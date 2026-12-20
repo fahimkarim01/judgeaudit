@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>judgeaudit: can your LLM judge replace a human annotator?</title>
+<meta name="description" content="Open implementation of the AltRA-Test for LLM judges, with a browser calculator and a replication on 14 public tasks.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <b>judgeaudit</b>
+  <nav aria-label="Sections">
+    <a href="#calculator">Calculator</a><a href="#replication">Replication</a><a href="#validation">Validation</a><a href="#method">Method</a><a href="https://github.com/fahimkarim01/judgeaudit">GitHub</a>
+  </nav>
+</div></header>
+<main>
+<div class="hero">
+  <h1>Can this LLM judge stand in for a human annotator?</h1>
+  <p>judgeaudit runs the AltRA-Test: a bootstrap non-inferiority test that compares an LLM judge against the human labels you already have, using only the pooled labels of anonymous annotators.</p>
+  <p>It comes as a Python package and command-line tool; this page runs the same test in your browser, and your data never leaves the tab.</p>
+  <div class="tiles" id="tiles"></div>
+</div>
+
+<section id="calculator">
+  <h2>Test your own judge</h2>
+  <p class="lede">Paste a CSV with one row per item. Columns starting with <code>human</code> hold the human labels (at least 3 per item); every other column is one judge. Load the example to see the format.</p>
+  <div class="card">
+    <textarea id="csv" aria-label="CSV input" spellcheck="false" placeholder="human_1,human_2,human_3,my_judge&#10;3,4,3,3&#10;..."></textarea>
+    <div class="row" style="margin-top:12px">
+      <label class="f">Label scale<select id="metric"><option value="auto">Detect</option><option value="ordinal">Ordinal (ordered numbers)</option><option value="nominal">Nominal (categories)</option></select></label>
+      <label class="f">Human column prefix<input type="text" id="prefix" value="human" size="8"></label>
+      <label class="f">Bootstrap draws<select id="B"><option>300</option><option>1000</option><option>3000</option></select></label>
+      <label class="f">Open CSV<input type="file" id="file" accept=".csv,text/csv"></label>
+      <button id="example">Load example</button>
+      <button class="primary" id="run">Run test</button>
+    </div>
+    <div id="calcout" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="replication">
+  <h2>Replication on 14 public tasks</h2>
+  <p class="lede">The paper publishes LLM-judge labels for many prompting setups per task. Each square below is one judge setting tested against that task's human labels with judgeaudit.</p>
+  <div class="card">
+    <div class="row"><label class="f">Judge family<select id="fam"></select></label></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>Passes the test</span><span><i class="out"></i>Does not pass</span></div>
+    <div class="scroll"><div id="grid" style="min-width:760px"></div></div>
+    <details class="tv"><summary>Table view</summary><div class="scroll" id="gridtable"></div></details>
+  </div>
+  <div class="two">
+    <div class="card"><h3>Pass rate by judge family</h3><p class="sub">Ours covers the 14 downloaded tasks; the paper covers all 20.</p><div id="famchart"></div>
+      <details class="tv"><summary>Table view</summary><div id="famtable"></div></details></div>
+    <div class="card"><h3>Human agreement matches the paper</h3><p class="sub">Krippendorff's alpha among human annotators, per task.</p><div class="scroll" id="agtable"></div></div>
+  </div>
+</section>
+
+<section id="validation">
+  <h2>Does the test behave?</h2>
+  <p class="lede">Simulated tasks with a known truth. A judge that is worse than the humans should almost never pass; a better one should usually pass.</p>
+  <div id="simwrap"></div>
+  <div id="multwrap"></div>
+</section>
+
+<section id="method" class="prose">
+  <h2>Method and limits</h2>
+  <p>For each bootstrap round, the test resamples items, draws <code>k</code> human labels per item, swaps one of them for the LLM label, and computes Krippendorff's alpha for the human panel and the mixed panel. It passes when the lower 5% quantile of the adjusted difference exceeds zero, where the adjustment adds a small margin that grows when humans disagree more.</p>
+  <p>This is an independent implementation written from the paper. The paper does not state its p-value convention or its ordinal distance, so judgeaudit uses a squared distance between ordered codes and <code>p = (1 + #{adjusted difference ≤ 0}) / (B + 1)</code>; with those choices the human agreement for all 14 tasks lands within 0.01 of the published values. Pass rates are not identical to the paper's, and the ensemble ordering differs; see the repository for the full table.</p>
+  <p>A pass means the judge is not distinguishably worse than a random human on this sample. It does not certify the judge on other data, and low human agreement (below about 0.2) makes any verdict weak.</p>
+  <p><b>Credits.</b> Method: Omar, Dror, Gueta, Gal, Reichart and Calderon, "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators" (arXiv 2611.26073), building on the Alt-Test of Calderon, Reichart and Dror (arXiv 2501.10970). Data: <code>naghamo/altra-test</code> on Hugging Face (CC BY 4.0); the example CSV is derived from its CEBaB portion.</p>
+</section>
+<footer>Md. Fahim Karim · MIT licence · <a href="https://github.com/fahimkarim01/judgeaudit">source</a></footer>
+</main>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="data/data.js"></script>
+<script src="altra.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

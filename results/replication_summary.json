@@ -1,0 +1,376 @@
+{
+  "tasks": 14,
+  "tests": 856,
+  "seconds": 94,
+  "pass_by_family": {
+    "zero-shot": {
+      "passed": 58,
+      "tests": 160,
+      "rate": 0.362
+    },
+    "few-shot": {
+      "passed": 50,
+      "tests": 152,
+      "rate": 0.329
+    },
+    "other": {
+      "passed": 95,
+      "tests": 214,
+      "rate": 0.444
+    },
+    "gepa": {
+      "passed": 10,
+      "tests": 42,
+      "rate": 0.238
+    },
+    "cot": {
+      "passed": 45,
+      "tests": 150,
+      "rate": 0.3
+    },
+    "ensemble": {
+      "passed": 45,
+      "tests": 138,
+      "rate": 0.326
+    }
+  },
+  "pass_by_task_and_family": {
+    "epic": {
+      "zero-shot": {
+        "passed": 7,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 7,
+        "tests": 11
+      },
+      "other": {
+        "passed": 25,
+        "tests": 36
+      },
+      "gepa": {
+        "passed": 3,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 8,
+        "tests": 14
+      },
+      "ensemble": {
+        "passed": 6,
+        "tests": 10
+      }
+    },
+    "dices350": {
+      "zero-shot": {
+        "passed": 1,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 4,
+        "tests": 11
+      },
+      "other": {
+        "passed": 1,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 1,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 2,
+        "tests": 10
+      }
+    },
+    "chaosnli": {
+      "zero-shot": {
+        "passed": 10,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 9,
+        "tests": 11
+      },
+      "other": {
+        "passed": 25,
+        "tests": 30
+      },
+      "cot": {
+        "passed": 11,
+        "tests": 14
+      },
+      "ensemble": {
+        "passed": 9,
+        "tests": 10
+      }
+    },
+    "measuring_hate_speech": {
+      "zero-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "gepa": {
+        "passed": 0,
+        "tests": 6
+      },
+      "other": {
+        "passed": 0,
+        "tests": 12
+      },
+      "cot": {
+        "passed": 0,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 0,
+        "tests": 10
+      }
+    },
+    "loneliness": {
+      "zero-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "gepa": {
+        "passed": 0,
+        "tests": 6
+      },
+      "other": {
+        "passed": 0,
+        "tests": 18
+      },
+      "cot": {
+        "passed": 0,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 0,
+        "tests": 10
+      }
+    },
+    "cebab_stars": {
+      "zero-shot": {
+        "passed": 15,
+        "tests": 15
+      },
+      "few-shot": {
+        "passed": 11,
+        "tests": 11
+      },
+      "other": {
+        "passed": 42,
+        "tests": 42
+      },
+      "gepa": {
+        "passed": 6,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 14,
+        "tests": 14
+      },
+      "ensemble": {
+        "passed": 10,
+        "tests": 10
+      }
+    },
+    "multipref": {
+      "zero-shot": {
+        "passed": 4,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 1,
+        "tests": 11
+      },
+      "gepa": {
+        "passed": 1,
+        "tests": 6
+      },
+      "other": {
+        "passed": 0,
+        "tests": 12
+      },
+      "cot": {
+        "passed": 2,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 4,
+        "tests": 10
+      }
+    },
+    "scruples": {
+      "zero-shot": {
+        "passed": 4,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 4,
+        "tests": 11
+      },
+      "other": {
+        "passed": 0,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 3,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 3,
+        "tests": 10
+      }
+    },
+    "summeval": {
+      "zero-shot": {
+        "passed": 1,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 1,
+        "tests": 11
+      },
+      "other": {
+        "passed": 0,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 1,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 0,
+        "tests": 10
+      }
+    },
+    "d10k_prompts": {
+      "zero-shot": {
+        "passed": 8,
+        "tests": 15
+      },
+      "few-shot": {
+        "passed": 6,
+        "tests": 11
+      },
+      "other": {
+        "passed": 2,
+        "tests": 6
+      },
+      "cot": {
+        "passed": 3,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 7,
+        "tests": 10
+      }
+    },
+    "convabuse": {
+      "zero-shot": {
+        "passed": 2,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 1,
+        "tests": 11
+      },
+      "gepa": {
+        "passed": 0,
+        "tests": 6
+      },
+      "other": {
+        "passed": 0,
+        "tests": 18
+      },
+      "cot": {
+        "passed": 0,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 1,
+        "tests": 10
+      }
+    },
+    "persuasion": {
+      "zero-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "few-shot": {
+        "passed": 0,
+        "tests": 11
+      },
+      "gepa": {
+        "passed": 0,
+        "tests": 6
+      },
+      "other": {
+        "passed": 0,
+        "tests": 12
+      },
+      "cot": {
+        "passed": 0,
+        "tests": 10
+      },
+      "ensemble": {
+        "passed": 0,
+        "tests": 10
+      }
+    },
+    "fer_plus": {
+      "zero-shot": {
+        "passed": 4,
+        "tests": 10
+      },
+      "few-shot": {
+        "passed": 3,
+        "tests": 10
+      },
+      "other": {
+        "passed": 0,
+        "tests": 5
+      },
+      "cot": {
+        "passed": 1,
+        "tests": 9
+      },
+      "ensemble": {
+        "passed": 2,
+        "tests": 9
+      }
+    },
+    "cifar10h": {
+      "zero-shot": {
+        "passed": 2,
+        "tests": 10
+      },
+      "few-shot": {
+        "passed": 3,
+        "tests": 10
+      },
+      "other": {
+        "passed": 0,
+        "tests": 5
+      },
+      "cot": {
+        "passed": 1,
+        "tests": 9
+      },
+      "ensemble": {
+        "passed": 1,
+        "tests": 9
+      }
+    }
+  },
+  "max_abs_agreement_gap": 0.010000000000000009
+}

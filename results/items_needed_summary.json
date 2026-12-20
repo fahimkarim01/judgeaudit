@@ -1,0 +1,36 @@
+{
+  "sizes": [
+    50,
+    75,
+    100,
+    150,
+    200
+  ],
+  "reps": 30,
+  "agreement": 0.9,
+  "judge_fails_full_sample": {
+    "settings": 102,
+    "reached": 100,
+    "median_items_needed": 50.0,
+    "reached_by_size": {
+      "50": 93,
+      "75": 98,
+      "100": 100,
+      "150": 100,
+      "200": 100
+    }
+  },
+  "judge_passes_full_sample": {
+    "settings": 58,
+    "reached": 36,
+    "median_items_needed": 150.0,
+    "reached_by_size": {
+      "50": 11,
+      "75": 16,
+      "100": 17,
+      "150": 28,
+      "200": 36
+    }
+  },
+  "seconds": 801
+}

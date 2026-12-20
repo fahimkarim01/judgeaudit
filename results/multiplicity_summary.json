@@ -1,0 +1,95 @@
+{
+  "by_task": {
+    "epic": {
+      "settings": 88,
+      "raw_pass": 60,
+      "holm_pass": 13,
+      "bh_pass": 53
+    },
+    "dices350": {
+      "settings": 48,
+      "raw_pass": 8,
+      "holm_pass": 0,
+      "bh_pass": 0
+    },
+    "chaosnli": {
+      "settings": 76,
+      "raw_pass": 62,
+      "holm_pass": 25,
+      "bh_pass": 61
+    },
+    "measuring_hate_speech": {
+      "settings": 60,
+      "raw_pass": 0,
+      "holm_pass": 0,
+      "bh_pass": 0
+    },
+    "loneliness": {
+      "settings": 66,
+      "raw_pass": 0,
+      "holm_pass": 0,
+      "bh_pass": 0
+    },
+    "cebab_stars": {
+      "settings": 98,
+      "raw_pass": 98,
+      "holm_pass": 98,
+      "bh_pass": 98
+    },
+    "multipref": {
+      "settings": 60,
+      "raw_pass": 11,
+      "holm_pass": 4,
+      "bh_pass": 8
+    },
+    "scruples": {
+      "settings": 48,
+      "raw_pass": 14,
+      "holm_pass": 9,
+      "bh_pass": 13
+    },
+    "summeval": {
+      "settings": 48,
+      "raw_pass": 3,
+      "holm_pass": 1,
+      "bh_pass": 1
+    },
+    "d10k_prompts": {
+      "settings": 52,
+      "raw_pass": 26,
+      "holm_pass": 6,
+      "bh_pass": 13
+    },
+    "convabuse": {
+      "settings": 66,
+      "raw_pass": 4,
+      "holm_pass": 0,
+      "bh_pass": 0
+    },
+    "persuasion": {
+      "settings": 60,
+      "raw_pass": 0,
+      "holm_pass": 0,
+      "bh_pass": 0
+    },
+    "fer_plus": {
+      "settings": 43,
+      "raw_pass": 9,
+      "holm_pass": 4,
+      "bh_pass": 7
+    },
+    "cifar10h": {
+      "settings": 43,
+      "raw_pass": 7,
+      "holm_pass": 0,
+      "bh_pass": 0
+    }
+  },
+  "total": {
+    "settings": 856,
+    "raw_pass": 302,
+    "holm_pass": 160,
+    "bh_pass": 254
+  },
+  "seconds": 414
+}
