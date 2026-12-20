@@ -4,7 +4,7 @@ A small Python package for checking whether an LLM judge agrees with human label
 
 I could not find code released for the paper, so this is written from its description. A few details the paper does not state are my own choices, listed under Limits below.
 
-There is also a copy of the test in JavaScript (`docs/`), so you can paste a CSV into a web page and get a verdict without installing anything. Nothing is uploaded.
+There is also a copy of the test in JavaScript (`docs/`), so you can paste a CSV into a web page and get a verdict without installing anything. Nothing is uploaded. The page is at https://fahimkarim01.github.io/judgeaudit/ and also shows the replication results.
 
 ## Install
 
